@@ -76,6 +76,7 @@ export default function Home() {
         <section className="projects" aria-labelledby="projects-title">
           <Carousel
             label="Featured projects"
+            autoplay
             indicator="dots"
             className="carousel-bleed"
             header={<SectionHeading kicker="featured projects" title={<span id="projects-title">Where happiness lives</span>} />}
@@ -195,7 +196,7 @@ export default function Home() {
           <div className="container">
             <SectionHeading center title={<span id="events-title">Our Events</span>} />
           </div>
-          <Carousel label="Our events" indicator="progress" arrows={false} className="carousel-bleed events-carousel">
+          <Carousel label="Our events" autoplay indicator="progress" arrows={false} className="carousel-bleed events-carousel">
             {events.map((e) => (
               <li key={e.month} className="event-card">
                 <div className="event-img">

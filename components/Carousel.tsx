@@ -12,6 +12,7 @@ type Props = {
   /** "dots" shows page dots under the track, "progress" a scroll progress bar. */
   indicator?: "dots" | "progress";
   arrows?: boolean;
+  autoplay?: boolean;
   className?: string;
   children: ReactNode;
 };
@@ -21,7 +22,8 @@ type Props = {
  * component only adds arrow buttons and an indicator, so content is fully
  * usable (swipe / scroll / keyboard) even before hydration.
  */
-export default function Carousel({ label, header, action, indicator, arrows = true, className, children }: Props) {
+export default function Carousel({ label, header, action, indicator, arrows = true, autoplay, className, children }: Props) {
+  const carouselRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLUListElement>(null);
   const [state, setState] = useState({ page: 0, pages: 1, start: 0, size: 0 });
 
@@ -67,15 +69,25 @@ export default function Carousel({ label, header, action, indicator, arrows = tr
     };
   }, [measure]);
 
-  const scrollBy = (dir: 1 | -1) => {
+  const scrollBy = useCallback((dir: 1 | -1, behavior: ScrollBehavior = "auto") => {
     const track = trackRef.current;
     if (!track) return;
     const max = track.scrollWidth - track.clientWidth;
     // Wrap around at the ends, like the original looping sliders.
     if (dir === 1 && track.scrollLeft >= max - 2) return track.scrollTo({ left: 0 });
     if (dir === -1 && track.scrollLeft <= 2) return track.scrollTo({ left: max });
-    track.scrollBy({ left: dir * step() });
-  };
+    track.scrollBy({ left: dir * step(), behavior });
+  }, [step]);
+
+  useEffect(() => {
+    if (!autoplay) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const timer = window.setInterval(() => {
+      if (document.hidden || motion.matches || carouselRef.current?.matches(":hover, :focus-within")) return;
+      scrollBy(1, "smooth");
+    }, 3000);
+    return () => window.clearInterval(timer);
+  }, [autoplay, scrollBy]);
 
   const goPage = (p: number) => {
     const track = trackRef.current;
@@ -96,7 +108,7 @@ export default function Carousel({ label, header, action, indicator, arrows = tr
   );
 
   return (
-    <div className={`carousel ${className ?? ""}`} role="region" aria-roledescription="carousel" aria-label={label}>
+    <div ref={carouselRef} className={`carousel ${className ?? ""}`} role="region" aria-roledescription="carousel" aria-label={label}>
       {(header || action || arrows) && (
         <div className="carousel-head container">
           {header}

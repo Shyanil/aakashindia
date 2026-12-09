@@ -13,7 +13,7 @@
   --placeholder: #eceef0;
   --white: #fff;
   --cw: 1170px;
-  --frame: 1440px; /* laptop layout width; wider screens centre the layout at this width */
+  --wide-content: 0px;
   --pad: 16px; /* side padding; 32px tablet, 20px phone */
   --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
@@ -119,7 +119,7 @@ button {
 
 .container {
   width: 100%;
-  max-width: calc(var(--cw) + 2 * var(--pad));
+  max-width: calc(var(--cw) + var(--wide-content) + 2 * var(--pad));
   margin-inline: auto;
   padding-inline: var(--pad);
 }
@@ -229,7 +229,7 @@ button {
 }
 .main-nav > ul {
   display: flex;
-  gap: 32px;
+  gap: clamp(10px, calc(10px + (100vw - 1200px) / 11), 32px);
 }
 .main-nav li {
   position: relative;
@@ -244,6 +244,7 @@ button {
   font-weight: 500;
   letter-spacing: 0.1px;
   line-height: 1;
+  white-space: nowrap;
 }
 .main-nav > ul > li > a::before {
   content: "";
@@ -385,6 +386,7 @@ button {
   font-size: 15px;
   font-weight: 400;
   line-height: 1.4;
+  white-space: nowrap;
 }
 .mobile-nav ul ul a {
   padding: 8px 0 8px 16px;
@@ -677,7 +679,7 @@ button {
 
 .carousel {
   /* first slide lines up with the content column; same inset on both sides */
-  --gutter: max(var(--pad), calc((100% - var(--cw)) / 2));
+  --gutter: max(var(--pad), calc((100% - var(--cw) - var(--wide-content)) / 2));
 }
 .carousel-head {
   display: flex;
@@ -2401,24 +2403,15 @@ button {
 
 /* ============ wide screens (> 1440px) ============ */
 
-/* The header, hero chrome and edge-anchored sections are laid out against the viewport edges.
-   On wider screens they stay within a centred --frame instead, so their spacing around the
-   1170px content column matches the laptop view. Full-width backgrounds still span the screen. */
 @media (min-width: 1441px) {
-  .header-inner,
-  .about,
-  .legacy,
-  .carousel-bleed {
-    max-width: var(--frame);
-    margin-inline: auto;
+  :root {
+    --wide-content: calc(100vw - 1440px);
   }
-  .hero-social {
-    left: calc((100% - var(--frame)) / 2 + 58px);
-  }
-  .hero-controls {
-    padding-inline: calc((100% - var(--frame)) / 2 + 60px);
-  }
-  .about-box {
-    padding-right: calc(var(--frame) * 0.179 + 45px);
+}
+
+@media (1200px <= width <= 1440px) {
+  .header-inner {
+    gap: clamp(12px, 1.67vw, 24px);
+    padding-inline: clamp(24px, calc(24px + (100vw - 1200px) / 7), 58px);
   }
 }
