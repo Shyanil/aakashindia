@@ -55,7 +55,6 @@ export const nav: NavItem[] = [
 
 export type HeroSlide = { kicker: string; lines: [string, string]; href: string; image: Img };
 
-// Source order. The live slider opens on slide 02 (Aakash Riviera), as in the reference screenshot.
 export const heroSlides: HeroSlide[] = [
   {
     kicker: "Aakash Nirvana",
@@ -88,7 +87,7 @@ export const heroSlides: HeroSlide[] = [
     image: { src: `${IMG}/2026-07-rathyatra-banner.webp`, width: 2240, height: 1260, alt: "Coming soon in Puri – Rath Yatra banner" },
   },
 ];
-export const HERO_INITIAL = 1;
+export const HERO_INITIAL = 0;
 
 export const about = {
   kicker: "WHO WE ARE",
@@ -102,7 +101,7 @@ export const about = {
 
 export const story = {
   title: "Story of Aakash India",
-  videoId: "0pwVXVCiqX8",
+  videoId: "W8qFs94WGCw",
   poster: { src: `${IMG}/2023-12-aakash-riviera-gallery-9.webp`, width: 1000, height: 560, alt: "Aerial render of Aakash Riviera on the riverfront" } satisfies Img,
 };
 

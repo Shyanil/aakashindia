@@ -6,7 +6,8 @@ import type { HeroSlide } from "@/lib/content";
 import { site } from "@/lib/content";
 import { ArrowRight, ChevronLeft, ChevronRight, socialIcon } from "./icons";
 
-const AUTOPLAY_MS = 7000;
+const FIRST_ADVANCE_MS = 2000;
+const AUTOPLAY_MS = 4000;
 const pad = (n: number) => String(n + 1).padStart(2, "0");
 
 export default function HeroSlider({ slides, initial = 0 }: { slides: HeroSlide[]; initial?: number }) {
@@ -14,7 +15,6 @@ export default function HeroSlider({ slides, initial = 0 }: { slides: HeroSlide[
   // Only the initial slide's image is in the server HTML. Others mount once
   // they are (about to be) shown, so the first load fetches a single hero image.
   const [mounted, setMounted] = useState<Set<number>>(() => new Set([initial]));
-  const [paused, setPaused] = useState(false);
   const [changed, setChanged] = useState(false);
   const n = slides.length;
 
@@ -31,18 +31,18 @@ export default function HeroSlider({ slides, initial = 0 }: { slides: HeroSlide[
   // Warm the next slide after the page has settled.
   useEffect(() => {
     const warm = () => setMounted((m) => new Set(m).add((initial + 1) % n));
-    const t = window.setTimeout(warm, 3500);
+    const t = window.setTimeout(warm, 500);
     return () => window.clearTimeout(t);
   }, [initial, n]);
 
   useEffect(() => {
-    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (n < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const t = window.setTimeout(() => {
       setMounted((m) => new Set(m).add((active + 2) % n));
       go(active + 1);
-    }, AUTOPLAY_MS);
+    }, changed ? AUTOPLAY_MS : FIRST_ADVANCE_MS);
     return () => window.clearTimeout(t);
-  }, [active, paused, go, n]);
+  }, [active, changed, go, n]);
 
   return (
     <section
@@ -50,10 +50,6 @@ export default function HeroSlider({ slides, initial = 0 }: { slides: HeroSlide[
       data-animate={changed}
       aria-roledescription="carousel"
       aria-label="Featured projects"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
     >
       {slides.map((s, i) => {
         const isActive = i === active;
@@ -77,7 +73,7 @@ export default function HeroSlider({ slides, initial = 0 }: { slides: HeroSlide[
                 sizes="100vw"
                 quality={75}
                 preload={i === initial}
-                loading={i === initial ? undefined : "lazy"}
+                loading={i === initial ? undefined : "eager"}
               />
             )}
             <div className="hero-content container">

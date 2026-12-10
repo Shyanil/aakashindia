@@ -10,7 +10,20 @@ export default function PromoPopup({ href, image }: { href: string; image: Img }
 
   useEffect(() => {
     const dialog = ref.current;
-    if (dialog && !dialog.open) dialog.showModal();
+    if (!dialog) return;
+
+    let previousY = window.scrollY;
+    const onScroll = () => {
+      const currentY = window.scrollY;
+      if (currentY > previousY && currentY > 0) {
+        window.removeEventListener("scroll", onScroll);
+        dialog.showModal();
+      }
+      previousY = currentY;
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const close = () => ref.current?.close();
@@ -29,7 +42,7 @@ export default function PromoPopup({ href, image }: { href: string; image: Img }
           <Close />
         </button>
         <a href={href} className="promo-image">
-          <Image {...image} alt={image.alt} sizes="(max-width: 767px) 92vw, 800px" loading="eager" />
+          <Image {...image} alt={image.alt} sizes="(max-width: 767px) 92vw, 800px" />
         </a>
         <a href={href} className="btn btn-gold promo-cta">
           View now <ArrowRight />
