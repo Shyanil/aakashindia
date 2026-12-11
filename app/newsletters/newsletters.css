@@ -1,0 +1,133 @@
+/* Newsletters page (/newsletters/). Shares tokens, header, footer, page banner and breakpoints
+   with app/globals.css. Every card uses a uniform 16:9 image frame and equal row height. */
+
+.nl-section {
+  padding: 70px 0 0;
+}
+
+.nl-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 30px;
+}
+
+.nl-grid > li {
+  display: flex;
+}
+
+.nl-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--white);
+  border: 1px solid #ece6dd;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(23, 62, 98, 0.06);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.nl-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 10px 28px rgba(23, 62, 98, 0.12);
+  transform: translateY(-2px);
+}
+
+.nl-card-figure {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--placeholder);
+}
+
+.nl-card-figure a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.nl-card-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.nl-card:hover .nl-card-figure img {
+  transform: scale(1.04);
+}
+
+.nl-card-body {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 18px;
+  text-align: center;
+}
+
+.nl-card-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--blue);
+  transition: color 0.25s ease;
+}
+
+.nl-card:hover .nl-card-title {
+  color: var(--gold);
+}
+
+.nl-card-title a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nl-card,
+  .nl-card-figure img {
+    transition: none;
+  }
+  .nl-card:hover {
+    transform: none;
+  }
+  .nl-card:hover .nl-card-figure img {
+    transform: none;
+  }
+}
+
+/* ============ tablet ============ */
+
+@media (max-width: 991px) {
+  .nl-section {
+    padding: 54px 0 0;
+  }
+  .nl-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .nl-card-title {
+    font-size: 22px;
+  }
+}
+
+/* ============ mobile ============ */
+
+@media (max-width: 639px) {
+  .nl-section {
+    padding: 44px 0 0;
+  }
+  .nl-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .nl-card-body {
+    padding: 18px 16px;
+  }
+  .nl-card-title {
+    font-size: 22px;
+  }
+}

@@ -264,7 +264,7 @@ export const footer = {
     { label: "Our Projects", href: `${SITE}/project/` },
     { label: "Land Development", href: "/land-development/" },
     { label: "Leasing Opportunities", href: "/leasing-opportunities/" },
-    { label: "Newsletters", href: `${SITE}/newsletter` },
+    { label: "Newsletters", href: "/newsletters/" },
     { label: "FAQ", href: "/faq/" },
   ],
   useful: [
