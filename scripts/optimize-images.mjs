@@ -21,8 +21,8 @@ const srcDir = path.join(root, "assets/aakash-india-originals");
 const outDir = path.join(root, "public/images/aakash-india");
 
 const MAX_WIDTH = 2400; // largest rendition next/image will ever request from us
-const PHOTO = { quality: 78, effort: 6, smartSubsample: true };
-const GRAPHIC = { quality: 90, alphaQuality: 100, effort: 6 }; // logos / transparent art
+const PHOTO = { quality: 92, effort: 6, smartSubsample: false };
+const GRAPHIC = { quality: 94, alphaQuality: 100, effort: 6 }; // logos / transparent art
 
 const stripExt = (f) => f.replace(/(\.(jpe?g|png|webp))+$/i, "");
 

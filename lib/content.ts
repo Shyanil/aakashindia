@@ -48,7 +48,7 @@ export const nav: NavItem[] = [
   { label: "Land", href: "/land-development/" },
   { label: "Leasing", href: "/leasing-opportunities/" },
   { label: "Career", href: "/career/" },
-  { label: "Blog", href: `${SITE}/blog/` },
+  { label: "Blog", href: "/blog/" },
   { label: "Contact", href: "/contact-us/" },
   { label: "FAQ", href: "/faq/" },
 ];
@@ -224,31 +224,31 @@ export const events: { month: string; text: string; image: Img }[] = [
 export const posts = [
   {
     title: "Discover Premium Apartments in Jamshedpur with Aakash India",
-    href: `${SITE}/discover-premium-apartments-in-jamshedpur-with-aakash-india/`,
+    href: "/discover-premium-apartments-in-jamshedpur-with-aakash-india/",
     date: "September 27, 2026",
     iso: "2026-09-27",
     image: { src: `${IMG}/2026-09-discover-premium-apartments-in-jamshedpur-with-aakash-india-850x480.webp`, width: 850, height: 480, alt: "Family walking outside premium apartments in Jamshedpur at sunset" },
   },
   {
     title: "Discover Luxury Living with Aakash India: Premium Residential Projects in Jamshedpur",
-    href: `${SITE}/discover-luxury-living-with-aakash-india-premium-residential-projects-in-jamshedpur/`,
+    href: "/discover-luxury-living-with-aakash-india-premium-residential-projects-in-jamshedpur/",
     date: "September 11, 2026",
     iso: "2026-09-11",
     image: { src: `${IMG}/2026-09-discover-luxury-living-with-aakash-india-premium-residential-850x480.webp`, width: 850, height: 480, alt: "Family playing on a lawn near residential towers" },
   },
   {
     title: "Find Your Perfect 3BHK Flat in Jamshedpur: A Comprehensive Buying Guide",
-    href: `${SITE}/find-your-perfect-3bhk-flat-in-jamshedpur-a-comprehensive-buying-guide/`,
+    href: "/find-your-perfect-3bhk-flat-in-jamshedpur-a-comprehensive-buying-guide/",
     date: "August 31, 2026",
     iso: "2026-08-31",
     image: { src: `${IMG}/2026-08-find-your-perfect-3bhk-flat-in-jamshedpur-850x480.webp`, width: 850, height: 480, alt: "3BHK flat buying guide for Jamshedpur" },
   },
 ];
 export const postCategories = [
-  { label: "Builders", href: `${SITE}/category/builders/` },
-  { label: "Real Estate", href: `${SITE}/category/builders/` },
+  { label: "Builders", href: "/blog/?category=builders" },
+  { label: "Real Estate", href: "/blog/?category=real-estate" },
 ];
-export const blogAuthor = { name: "Aakash India", href: `${SITE}/author/devaakash/` };
+export const blogAuthor = { name: "Aakash India", href: "/blog/" };
 
 export const footer = {
   newsletterBg: { src: `${IMG}/2023-12-night-drone.webp`, width: 2000, height: 1125, alt: "" } satisfies Img,
@@ -268,7 +268,7 @@ export const footer = {
     { label: "FAQ", href: "/faq/" },
   ],
   useful: [
-    { label: "Blog", href: `${SITE}/blog/` },
+    { label: "Blog", href: "/blog/" },
     { label: "Home Loan EMI Calculator", href: `${SITE}/home-loan-emi-calculator/` },
     { label: "Contact", href: "/contact-us/" },
     { label: "Privacy Policy", href: `${SITE}/privacy-policy/` },
