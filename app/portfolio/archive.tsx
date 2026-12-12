@@ -139,7 +139,7 @@ function ProjectCard({ project: p, eager }: { project: Project; eager: boolean }
       </div>
       <div className="pf-card-body">
         <h2 className="pf-card-title">
-          <a href={p.href}>{p.name}</a>
+          {p.href.startsWith("/") ? <Link href={p.href}>{p.name}</Link> : <a href={p.href}>{p.name}</a>}
         </h2>
         <p className="pf-card-loc">{p.location}</p>
         <dl className="pf-card-list">

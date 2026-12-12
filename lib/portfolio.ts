@@ -40,7 +40,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-riveria-mall",
     name: "Aakash Riviera Mall",
-    href: `${SITE}/portfolio/aakash-riveria-mall/`,
+    href: "/portfolio/aakash-riveria-mall/",
     location: "New Jamshedpur",
     status: "Ongoing",
     area: "405 sqft to 13538 sqft",
@@ -55,7 +55,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-aananda",
     name: "Aakash Aananda",
-    href: `${SITE}/portfolio/aakash-aananda/`,
+    href: "/portfolio/aakash-aananda/",
     location: "Dimna main road",
     status: "Ongoing",
     area: "1763 sq. to 4797 sq. ft.",
@@ -70,7 +70,7 @@ export const projects: Project[] = [
   {
     slug: "nirvana",
     name: "Aakash Nirvana",
-    href: `${SITE}/portfolio/nirvana/`,
+    href: "/portfolio/nirvana/",
     location: "Sonari, Jamshedpur",
     status: "Ongoing",
     area: "2150 to 3700 sq. ft",
@@ -85,7 +85,7 @@ export const projects: Project[] = [
   {
     slug: "courtyard",
     name: "Aakash Courtyard",
-    href: `${SITE}/portfolio/courtyard/`,
+    href: "/portfolio/courtyard/",
     location: "New Jamshedpur",
     status: "Ongoing",
     area: "957 to 3012 sq. ft",
@@ -100,7 +100,7 @@ export const projects: Project[] = [
   {
     slug: "skyline",
     name: "Aakash Skyline",
-    href: `${SITE}/portfolio/skyline/`,
+    href: "/portfolio/skyline/",
     location: "Mango, Jamshedpur",
     status: "Ongoing",
     area: "1052 to 2385 sq. ft",
@@ -115,7 +115,7 @@ export const projects: Project[] = [
   {
     slug: "riviera",
     name: "Aakash Riviera",
-    href: `${SITE}/portfolio/riviera/`,
+    href: "/portfolio/riviera/",
     location: "New Jamshedpur",
     status: "Completed",
     area: "1700 to 4100 sq. ft",
@@ -130,7 +130,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-heights",
     name: "Aakash Heights",
-    href: `${SITE}/portfolio/aakash-heights/`,
+    href: "/portfolio/aakash-heights/",
     location: "Mango, Jamshedpur",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -145,7 +145,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-greens",
     name: "Aakash Greens",
-    href: `${SITE}/portfolio/aakash-greens/`,
+    href: "/portfolio/aakash-greens/",
     location: "Mango, Jamshedpur",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -160,7 +160,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-saha",
     name: "Aakash Saha",
-    href: `${SITE}/portfolio/aakash-saha/`,
+    href: "/portfolio/aakash-saha/",
     location: "New Purulia Road, Mango",
     status: "Completed",
     area: "1110 - 1550 Sq ft",
@@ -175,7 +175,7 @@ export const projects: Project[] = [
   {
     slug: "choudhary-aakash-enclave",
     name: "Choudhary Aakash Enclave",
-    href: `${SITE}/portfolio/choudhary-aakash-enclave/`,
+    href: "/portfolio/choudhary-aakash-enclave/",
     location: "New Purulia Road, Mango",
     status: "Completed",
     area: "1110 - 1550 Sq ft",
@@ -190,7 +190,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-manna",
     name: "Aakash Manna",
-    href: `${SITE}/portfolio/aakash-manna/`,
+    href: "/portfolio/aakash-manna/",
     location: "Opp Monni Baba Mandir, Sonari",
     status: "Completed",
     area: "1275- 2324 Sq ft",
@@ -205,7 +205,7 @@ export const projects: Project[] = [
   {
     slug: "gyan-aakash",
     name: "Gyan Aakash",
-    href: `${SITE}/portfolio/gyan-aakash/`,
+    href: "/portfolio/gyan-aakash/",
     location: "Kutchary Road, Rourkela",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -220,7 +220,7 @@ export const projects: Project[] = [
   {
     slug: "aadya-aakash",
     name: "Aadya Aakash",
-    href: `${SITE}/portfolio/aadya-aakash/`,
+    href: "/portfolio/aadya-aakash/",
     location: "Contractors Area, Bistupur",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -235,7 +235,7 @@ export const projects: Project[] = [
   {
     slug: "swastik-prabha-aakash",
     name: "Swastik Prabha Aakash",
-    href: `${SITE}/portfolio/swastik-prabha-aakash/`,
+    href: "/portfolio/swastik-prabha-aakash/",
     location: "Contractors Area, Bistupur",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -250,7 +250,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-ajmera",
     name: "Aakash Ajmera",
-    href: `${SITE}/portfolio/aakash-ajmera/`,
+    href: "/portfolio/aakash-ajmera/",
     location: "Dimna Road, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -265,7 +265,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-dchoudhary",
     name: "Aakash D’Choudhary",
-    href: `${SITE}/portfolio/aakash-dchoudhary/`,
+    href: "/portfolio/aakash-dchoudhary/",
     location: "Dimna Road, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -280,7 +280,7 @@ export const projects: Project[] = [
   {
     slug: "uday-aakash-tower",
     name: "Uday Aakash Tower",
-    href: `${SITE}/portfolio/uday-aakash-tower/`,
+    href: "/portfolio/uday-aakash-tower/",
     location: "Dimna Road, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -295,7 +295,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-kalsi-tower",
     name: "Aakash Kalsi Tower",
-    href: `${SITE}/portfolio/aakash-kalsi-tower/`,
+    href: "/portfolio/aakash-kalsi-tower/",
     location: "Dimna Road, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -310,7 +310,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-tower",
     name: "Aakash Tower",
-    href: `${SITE}/portfolio/aakash-tower/`,
+    href: "/portfolio/aakash-tower/",
     location: "Dimna Road, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -325,7 +325,7 @@ export const projects: Project[] = [
   {
     slug: "aakashdeep-plaza",
     name: "Aakashdeep Plaza",
-    href: `${SITE}/portfolio/aakashdeep-plaza/`,
+    href: "/portfolio/aakashdeep-plaza/",
     location: "Golmuri, Jamshedpur",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -340,7 +340,7 @@ export const projects: Project[] = [
   {
     slug: "aakash-ganga",
     name: "Aakash Ganga",
-    href: `${SITE}/portfolio/aakash-ganga/`,
+    href: "/portfolio/aakash-ganga/",
     location: "New Purulia Road, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",
@@ -355,7 +355,7 @@ export const projects: Project[] = [
   {
     slug: "payal-cinema",
     name: "Payal Cinema",
-    href: `${SITE}/portfolio/payal-cinema/`,
+    href: "/portfolio/payal-cinema/",
     location: "Payal Cinema Complex, Mango",
     status: "Completed",
     area: "2000 - 3500 Sq ft",

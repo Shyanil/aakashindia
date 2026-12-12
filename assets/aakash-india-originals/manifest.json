@@ -170,6 +170,12 @@
     "bytes": 195684,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2023/12/Aakash-Skyline.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2023-12-aakash-skyline.jpg",
+    "bytes": 509430,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2023/12/cam-03-.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2023-12-cam-03-.jpg",
@@ -206,10 +212,106 @@
     "bytes": 434864,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/1-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-1-1.jpg",
+    "bytes": 25144,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/1-2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-1-2.jpg",
+    "bytes": 32786,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-1.jpg",
+    "bytes": 26576,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/10-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-10-1.jpg",
+    "bytes": 22516,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/10.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-10.jpg",
+    "bytes": 27218,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/11-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-11-1.jpg",
+    "bytes": 28745,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/11.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-11.jpg",
+    "bytes": 21341,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/12-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-12-1.jpg",
+    "bytes": 31666,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/12.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-12.jpg",
+    "bytes": 30643,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/1f.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-1f.webp",
+    "bytes": 16852,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/2-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-2-1.jpg",
+    "bytes": 27904,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/2-2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-2-2.jpg",
+    "bytes": 34911,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-2.jpg",
+    "bytes": 26306,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/2017-01-08.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-2017-01-08.jpg",
     "bytes": 58006,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/2f.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-2f.webp",
+    "bytes": 16906,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/3-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-3-1.jpg",
+    "bytes": 25242,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/3-2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-3-2.jpg",
+    "bytes": 31041,
     "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/3-3-1024x466.jpg": {
@@ -230,11 +332,215 @@
     "bytes": 207250,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/3.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-3.jpg",
+    "bytes": 24934,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/3f.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-3f.webp",
+    "bytes": 17396,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/4-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-4-1.jpg",
+    "bytes": 28850,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/4-2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-4-2.jpg",
+    "bytes": 28347,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/4-3.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-4-3.jpg",
+    "bytes": 24672,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/4.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-4.jpg",
+    "bytes": 29513,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/4f.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-4f.webp",
+    "bytes": 19122,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/5-2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-5-2.jpg",
+    "bytes": 24683,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/5.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-5.jpg",
+    "bytes": 20942,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/5f.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-5f.webp",
+    "bytes": 19322,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/6-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-6-1.jpg",
+    "bytes": 28706,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/6.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-6.jpg",
+    "bytes": 31222,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/6f.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-6f.webp",
+    "bytes": 16552,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/7-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-7-1.jpg",
+    "bytes": 19857,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/7.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-7.jpg",
+    "bytes": 32014,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/8-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-8-1.jpg",
+    "bytes": 26722,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/8.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-8.jpg",
+    "bytes": 27154,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/9-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-9-1.jpg",
+    "bytes": 29187,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/9.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-9.jpg",
+    "bytes": 30489,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Aakash-India-Shot-13-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-aakash-india-shot-13-1.jpg",
+    "bytes": 249377,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Aakash-India-Shot-13.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-aakash-india-shot-13.jpg",
+    "bytes": 249377,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Aakash-india-Shot-17-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-aakash-india-shot-17-1-scaled.jpg",
+    "bytes": 306650,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/Aerial-.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-aerial-.jpg",
     "bytes": 363410,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Aerial-1-2-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-aerial-1-2-scaled.jpg",
+    "bytes": 389092,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Akash-Lobby.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-akash-lobby.jpg",
+    "bytes": 353431,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/akash-riviear.jpeg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-akash-riviear.jpeg",
+    "bytes": 155198,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/backup.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-backup.png",
+    "bytes": 3324,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Banquet.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-banquet.jpg",
+    "bytes": 345373,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/banquet.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-banquet.png",
+    "bytes": 3635,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/basement-plan-1-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-basement-plan-1-1.webp",
+    "bytes": 49782,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Bedroom.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-bedroom.jpg",
+    "bytes": 320775,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/bowling.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-bowling.png",
+    "bytes": 36349,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/brainstorming.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-brainstorming.png",
+    "bytes": 3075,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Business-centre_C.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-business-centre_c.jpg",
+    "bytes": 508564,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/cam_07-D1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-cam_07-d1.jpg",
+    "bytes": 203314,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/Cam-01-1024x717.jpg": {
     "status": "skipped-variant"
@@ -274,6 +580,24 @@
     "file": "assets/aakash-india-originals/2024-01-cam-05-1-scaled.jpg",
     "bytes": 393079,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/cam-1-1-high.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-cam-1-1-high.jpg",
+    "bytes": 357977,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/cam-2-high.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-cam-2-high.jpg",
+    "bytes": 363340,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/chairs.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-chairs.png",
+    "bytes": 2591,
+    "type": "image/png"
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/currency.png": {
     "status": "ok",
@@ -335,29 +659,71 @@
     "bytes": 357076,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00173-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00173-scaled.jpg",
+    "bytes": 205754,
+    "cached": true
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00180-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00180-1400x700.jpg",
     "bytes": 97145,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00180-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00180-scaled.jpg",
+    "bytes": 211426,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00206-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00206-scaled.jpg",
+    "bytes": 219144,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00213-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00213-1400x700.jpg",
     "bytes": 78183,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00213-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00213-scaled.jpg",
+    "bytes": 269744,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00245-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00245-1400x700.jpg",
     "bytes": 103890,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00245-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00245-scaled.jpg",
+    "bytes": 211750,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00261-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00261-scaled.jpg",
+    "bytes": 262324,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00264-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00264-1400x700.jpg",
     "bytes": 73410,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00264-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00264-scaled.jpg",
+    "bytes": 170306,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00269-scaled.jpg": {
     "status": "ok",
@@ -369,25 +735,67 @@
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00309-1400x700.jpg",
     "bytes": 139766,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00309-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00309-scaled.jpg",
+    "bytes": 253490,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00315-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00315-scaled.jpg",
+    "bytes": 275333,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00325-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00325-1400x700.jpg",
     "bytes": 111717,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00325-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00325-scaled.jpg",
+    "bytes": 205596,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00332-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00332-scaled.jpg",
+    "bytes": 152040,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00340-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00340-1400x700.jpg",
     "bytes": 132419,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00340-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00340-scaled.jpg",
+    "bytes": 477687,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00348-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00348-scaled.jpg",
+    "bytes": 214553,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00357-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00357-1400x700.jpg",
     "bytes": 78854,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00357-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00357-scaled.jpg",
+    "bytes": 201221,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00370-scaled.jpg": {
     "status": "ok",
@@ -399,19 +807,49 @@
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00377-1400x700.jpg",
     "bytes": 109559,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00377-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00377-scaled.jpg",
+    "bytes": 226320,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00380-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00380-scaled.jpg",
+    "bytes": 191387,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00389-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00389-1400x700.jpg",
     "bytes": 109185,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00389-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00389-scaled.jpg",
+    "bytes": 200942,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00393-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00393-scaled.jpg",
+    "bytes": 251032,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00412-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00412-1400x700.jpg",
     "bytes": 114772,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00412-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00412-scaled.jpg",
+    "bytes": 228813,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/DSC00414-scaled.jpg": {
     "status": "ok",
@@ -423,7 +861,19 @@
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-dsc00425-1400x700.jpg",
     "bytes": 97528,
-    "type": "image/jpeg"
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00425-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00425-scaled.jpg",
+    "bytes": 194462,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/DSC00426-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-dsc00426-scaled.jpg",
+    "bytes": 189180,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/ElavationCam_Aakash-India02.jpg": {
     "status": "ok",
@@ -431,11 +881,23 @@
     "bytes": 295830,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Entrance-lobby-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-entrance-lobby-1.jpg",
+    "bytes": 355442,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/EX_10.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-ex_10.jpg",
     "bytes": 290744,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/EX_20.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-ex_20.jpg",
+    "bytes": 240650,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/Ext-01-2-scaled.jpg": {
     "status": "ok",
@@ -443,17 +905,110 @@
     "bytes": 384000,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/FIRST-FLOOR-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-first-floor-1.webp",
+    "bytes": 71468,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Front-Cam-Akash-Rivera-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-front-cam-akash-rivera-scaled.jpg",
+    "bytes": 912235,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/ground-flor-plan.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-ground-flor-plan.jpg",
+    "bytes": 79369,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Gym-2.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-gym-2.jpg",
+    "bytes": 230994,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Gym-3.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-gym-3.jpg",
+    "bytes": 336419,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Gym.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-gym.jpg",
+    "bytes": 338729,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Indoor-Game_JPEG.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-indoor-game_jpeg.jpg",
+    "bytes": 388855,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Kitchen.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-kitchen.jpg",
+    "bytes": 242732,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Living-_-Dining_JPEG.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-living-_-dining_jpeg.jpg",
+    "bytes": 262710,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Living-Room.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-living-room.jpg",
+    "bytes": 231165,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/lower-ground-floor-plan.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-lower-ground-floor-plan.webp",
+    "bytes": 66410,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/mezzanin-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-mezzanin-scaled.jpg",
+    "bytes": 247023,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/night-club.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-night-club.png",
+    "bytes": 3408,
+    "type": "image/png"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/on-time.png": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-on-time.png",
     "bytes": 3798,
     "cached": true
   },
-  "https://aakashindia.in/wp-content/uploads/2024/01/pexels-vladimir-srajber-15072148-1400x700.jpg": {
+  "https://aakashindia.in/wp-content/uploads/2024/01/parking.png": {
     "status": "ok",
-    "file": "assets/aakash-india-originals/2024-01-pexels-vladimir-srajber-15072148-1400x700.jpg",
-    "bytes": 139360,
-    "type": "image/jpeg"
+    "file": "assets/aakash-india-originals/2024-01-parking.png",
+    "bytes": 2292,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/people.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-people.png",
+    "bytes": 2822,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/pexels-vladimir-srajber-15072148-1400x700.jpg": {
+    "status": "skipped-variant"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/pexels-vladimir-srajber-15072148.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-pexels-vladimir-srajber-15072148.jpg",
+    "bytes": 255570,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/piggy-bank.png": {
     "status": "ok",
@@ -461,10 +1016,58 @@
     "bytes": 3133,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/playing-cards.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-playing-cards.png",
+    "bytes": 2938,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/playing.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-playing.png",
+    "bytes": 35934,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Pool-Cam_Aakash-India-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-pool-cam_aakash-india-1.jpg",
+    "bytes": 314773,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/project-page-scaled.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-project-page-scaled.jpg",
     "bytes": 448693,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Retail-Corridor-Cam.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-retail-corridor-cam.jpg",
+    "bytes": 351907,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Retail-Entry-Cam.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-retail-entry-cam.jpg",
+    "bytes": 343099,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Retail.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-retail.jpg",
+    "bytes": 323879,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Riviera_Independence_day.jpeg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-riviera_independence_day.jpeg",
+    "bytes": 70250,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Road-Cam-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-road-cam-1-scaled.jpg",
+    "bytes": 371867,
     "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/rsz_retail_cam.jpg": {
@@ -478,6 +1081,24 @@
     "file": "assets/aakash-india-originals/2024-01-sales-1.png",
     "bytes": 5221,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/second-floor.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-second-floor.webp",
+    "bytes": 75912,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/shopping-mall.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-shopping-mall.png",
+    "bytes": 1834,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/Shot_14_-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-shot_14_-1.jpg",
+    "bytes": 271563,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/Shot-07.jpg": {
     "status": "ok",
@@ -791,11 +1412,65 @@
     "bytes": 6934,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/01/smoking.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-smoking.png",
+    "bytes": 2524,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/travelling.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-travelling.png",
+    "bytes": 2939,
+    "type": "image/png"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/01/trust.png": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-01-trust.png",
     "bytes": 8050,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/TYPE-B.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-type-b.webp",
+    "bytes": 53276,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/TYPE-C-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-type-c-1.webp",
+    "bytes": 54318,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/TYPE-D-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-type-d-1.webp",
+    "bytes": 65648,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/TYPE-E-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-type-e-1.webp",
+    "bytes": 52164,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/TYPE-F-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-type-f-1.webp",
+    "bytes": 57078,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/TYPICAL-FLOOR-PLAN-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-typical-floor-plan-1.webp",
+    "bytes": 75494,
+    "type": "image/webp"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/UPPER-GROUND-FLOOR-PLAN-1.webp": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-01-upper-ground-floor-plan-1.webp",
+    "bytes": 80264,
+    "type": "image/webp"
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-02-12-at-12.01.49-PM.jpeg": {
     "status": "ok",
@@ -810,16 +1485,22 @@
     "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-09-at-11.47.53-1400x700.jpeg": {
+    "status": "skipped-variant"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-09-at-11.47.53.jpeg": {
     "status": "ok",
-    "file": "assets/aakash-india-originals/2024-01-whatsapp-image-2023-09-09-at-11.47.53-1400x700.jpeg",
-    "bytes": 172205,
-    "type": "image/jpeg"
+    "file": "assets/aakash-india-originals/2024-01-whatsapp-image-2023-09-09-at-11.47.53.jpeg",
+    "bytes": 281472,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-09-at-11.47.55.jpeg-1400x700.jpg": {
+    "status": "skipped-variant"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-09-at-11.47.55.jpeg.jpg": {
     "status": "ok",
-    "file": "assets/aakash-india-originals/2024-01-whatsapp-image-2023-09-09-at-11.47.55.jpeg-1400x700.jpg",
-    "bytes": 117796,
-    "type": "image/jpeg"
+    "file": "assets/aakash-india-originals/2024-01-whatsapp-image-2023-09-09-at-11.47.55.jpeg.jpg",
+    "bytes": 179785,
+    "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2024/02/1.jpg": {
     "status": "ok",
@@ -833,17 +1514,89 @@
     "bytes": 84461,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Akash_Riviera_Combined_Brochure_Floor-Plan-01.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-akash_riviera_combined_brochure_floor-plan-01.png",
+    "bytes": 6783670,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Akash-Nirvana-Floor-plan-page-01.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-akash-nirvana-floor-plan-page-01.png",
+    "bytes": 1778099,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Akash-Nirvana-Floor-plan-page-02.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-akash-nirvana-floor-plan-page-02.png",
+    "bytes": 468850,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Akash-Nirvana-Floor-plan-page-06.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-akash-nirvana-floor-plan-page-06.png",
+    "bytes": 398547,
+    "type": "image/png"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/02/blog.png": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-02-blog.png",
     "bytes": 670828,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Business-centre_C-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-business-centre_c-scaled.jpg",
+    "bytes": 651375,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Cafe-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-cafe-scaled.jpg",
+    "bytes": 290725,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Conference-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-conference-scaled.jpg",
+    "bytes": 225178,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2024/02/culture.png": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2024-02-culture.png",
     "bytes": 1999,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Entrance-Lobby_C-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-entrance-lobby_c-scaled.jpg",
+    "bytes": 387180,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/EX_03-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-ex_03-scaled.jpg",
+    "bytes": 488187,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/EX_06-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-ex_06-1-scaled.jpg",
+    "bytes": 389395,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/ex2-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-ex2-scaled.jpg",
+    "bytes": 385029,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Ext-01-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-ext-01-1-scaled.jpg",
+    "bytes": 384000,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2024/02/image-1-1024x461.jpg": {
     "status": "skipped-variant"
@@ -862,6 +1615,18 @@
     "file": "assets/aakash-india-originals/2024-02-image-1.jpg",
     "bytes": 61635,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Office-Area-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-office-area-scaled.jpg",
+    "bytes": 317371,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2024/02/Office-Deck-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2024-02-office-deck-scaled.jpg",
+    "bytes": 239001,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2024/02/shutterstock_130099715-1-scaled.jpg": {
     "status": "ok",
@@ -1076,11 +1841,197 @@
     "bytes": 9901,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_AW-18-scaled-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_aw-18-scaled-1.jpg",
+    "bytes": 508747,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-01-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-01-scaled.jpg",
+    "bytes": 303387,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-02-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-02-scaled.jpg",
+    "bytes": 317657,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-03-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-03-scaled.jpg",
+    "bytes": 283447,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-04-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-04-scaled.jpg",
+    "bytes": 394344,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-05-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-05-scaled.jpg",
+    "bytes": 388726,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-06-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-06-scaled.jpg",
+    "bytes": 385266,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-07-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-07-scaled.jpg",
+    "bytes": 370644,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-08-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-08-scaled.jpg",
+    "bytes": 377978,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-09-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-09-scaled.jpg",
+    "bytes": 222503,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-10-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-10-scaled.jpg",
+    "bytes": 271159,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-11-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-11-scaled.jpg",
+    "bytes": 315466,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-13-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-13-scaled.jpg",
+    "bytes": 299147,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-14-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-14-scaled.jpg",
+    "bytes": 285230,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-15-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-15-scaled.jpg",
+    "bytes": 213085,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-16-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-16-scaled.jpg",
+    "bytes": 344777,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-17-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-17-scaled.jpg",
+    "bytes": 400597,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Aakash-Ananda_Brochure_22x11_Floor-Plan-18-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-aakash-ananda_brochure_22x11_floor-plan-18-scaled.jpg",
+    "bytes": 340126,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/air-conditioner.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-air-conditioner.png",
+    "bytes": 19176,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/banquet-revised-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-banquet-revised-1-scaled.jpg",
+    "bytes": 597759,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Entrance-lobby-revised-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-entrance-lobby-revised-scaled.jpg",
+    "bytes": 589945,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/esoteric.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-esoteric.png",
+    "bytes": 55755,
+    "type": "image/png"
+  },
   "https://aakashindia.in/wp-content/uploads/2025/01/How-to-Choose-a-Home-That-Will-Adapt-as-Your-Family-Expands.png": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2025-01-how-to-choose-a-home-that-will-adapt-as-your-family-expands.png",
     "bytes": 1040013,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/Liv-Din-revised-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-liv-din-revised-scaled.jpg",
+    "bytes": 554683,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/location-1.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-location-1.png",
+    "bytes": 31851,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/motorway-1.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-motorway-1.png",
+    "bytes": 20867,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/skyscrapers.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-skyscrapers.png",
+    "bytes": 10664,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/terrace-1.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-terrace-1.png",
+    "bytes": 24157,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/terrace.png": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-terrace.png",
+    "bytes": 24157,
+    "type": "image/png"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/view1-scaled-e1737812106378.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-view1-scaled-e1737812106378.jpg",
+    "bytes": 717758,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/view3-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-view3-1-scaled.jpg",
+    "bytes": 877874,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/view3-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-view3-scaled.jpg",
+    "bytes": 877874,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2025/01/view4-1400x700.jpg": {
     "status": "ok",
@@ -1088,11 +2039,125 @@
     "bytes": 235802,
     "cached": true
   },
+  "https://aakashindia.in/wp-content/uploads/2025/01/view4-2-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-view4-2-scaled.jpg",
+    "bytes": 704884,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/01/view4-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-01-view4-scaled.jpg",
+    "bytes": 704884,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/06/Cam_02-REV-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-06-cam_02-rev-1-scaled.jpg",
+    "bytes": 970758,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/06/Cam_05_Akash-Rivera-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-06-cam_05_akash-rivera-scaled.jpg",
+    "bytes": 917692,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/06/Happy-Street-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-06-happy-street-scaled.jpg",
+    "bytes": 977908,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/06/Pool-cam-2-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-06-pool-cam-2-scaled.jpg",
+    "bytes": 928885,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/06/Pool-Cam-scaled-e1749040306975.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-06-pool-cam-scaled-e1749040306975.jpg",
+    "bytes": 946805,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/1st-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-1st-1.jpg",
+    "bytes": 146463,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/2nd-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-2nd-1.jpg",
+    "bytes": 158715,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/3rd-1.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-3rd-1.jpg",
+    "bytes": 359012,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/5kEast-Court-min-scaled.jpeg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-5keast-court-min-scaled.jpeg",
+    "bytes": 518007,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/Atrium-01-min-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-atrium-01-min-scaled.jpg",
+    "bytes": 628018,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/Atrium-02-min-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-atrium-02-min-scaled.jpg",
+    "bytes": 734034,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/Atrium-03-min-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-atrium-03-min-scaled.jpg",
+    "bytes": 558114,
+    "type": "image/jpeg"
+  },
   "https://aakashindia.in/wp-content/uploads/2025/07/Cam_02-REV-1-min-1400x700.jpg": {
     "status": "ok",
     "file": "assets/aakash-india-originals/2025-07-cam_02-rev-1-min-1400x700.jpg",
     "bytes": 226197,
     "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/Cam_02-REV-1-min-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-cam_02-rev-1-min-scaled.jpg",
+    "bytes": 738033,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/East-Court-min-1-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-east-court-min-1-scaled.jpg",
+    "bytes": 961192,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/ground.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-ground.jpg",
+    "bytes": 212537,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/lake-Cam_Rivera-min-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-lake-cam_rivera-min-scaled.jpg",
+    "bytes": 736067,
+    "type": "image/jpeg"
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/07/Night-Drone-min-scaled.jpeg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-07-night-drone-min-scaled.jpeg",
+    "bytes": 342452,
+    "type": "image/jpeg"
   },
   "https://aakashindia.in/wp-content/uploads/2025/07/pexels-pavel-danilyuk-7937319-scaled.jpg": {
     "status": "ok",
@@ -1152,6 +2217,18 @@
     "status": "ok",
     "file": "assets/aakash-india-originals/2025-08-top-four-tips-sell-a-flat-faster-01-1-scaled-1.jpg",
     "bytes": 174164,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/12/Aakash-Riviera-E-Brochure-1_page-0027-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-12-aakash-riviera-e-brochure-1_page-0027-scaled.jpg",
+    "bytes": 393519,
+    "cached": true
+  },
+  "https://aakashindia.in/wp-content/uploads/2025/12/Aakash-Riviera-E-Brochure-1_page-0028-scaled.jpg": {
+    "status": "ok",
+    "file": "assets/aakash-india-originals/2025-12-aakash-riviera-e-brochure-1_page-0028-scaled.jpg",
+    "bytes": 244103,
     "cached": true
   },
   "https://aakashindia.in/wp-content/uploads/2026/05/DSC00335-scaled.jpg": {
